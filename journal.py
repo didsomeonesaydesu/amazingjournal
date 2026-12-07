@@ -1,5 +1,4 @@
 import tkinter as tk
-import datetime as datetime
 from time import sleep
 from entries import open_dialog
 from encrypt import check_password
@@ -7,7 +6,6 @@ from encrypt import saved_hash
 def on_click():
     print("button clicked!")
 def submit_password():
-    x = 0
     pwd = password_entry.get()
     passcheck = check_password(pwd, saved_hash)
     if passcheck == True:
@@ -18,18 +16,13 @@ def submit_password():
         open_dialog()
 
     else:
-        x + 1
         print("WRONG")
-        if x < 2:
-            label2 = tk.Label(root, text="ACCESS DENIED", font=(24))
-            label2.pack(pady=0)
-            label2.configure(bg="red")
-        else:
-            sleep(1)
+        label2 = tk.Label(root, text="ACCESS DENIED", font=(24))
+        label2.pack(pady=0)
+        label2.configure(bg="red")
+        sleep(1)
 
 
-
-# Create the main application window
 root = tk.Tk()
 root.title("Password Entry")
 root.geometry("600x300")
@@ -49,7 +42,4 @@ button.pack(pady=20)
 button.config(bg="Hot Pink")
 
 
-
-
-# Run the application event loop
 root.mainloop()
