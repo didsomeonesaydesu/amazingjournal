@@ -23,7 +23,7 @@ def submit_password():
         sleep(1)
 
 root = tk.Tk()
-root.title("Password Entry")
+root.title("Journal Tech 2000")
 root.geometry("600x300")
 root.configure(bg="pink")
 root.resizable(False, False)
