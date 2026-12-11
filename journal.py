@@ -14,14 +14,13 @@ def submit_password():
         label.configure(bg="lime")
         print("CORRECT")
         open_dialog()
-
+        root.destroy()
     else:
         print("WRONG")
         label2 = tk.Label(root, text="ACCESS DENIED", font=(24))
         label2.pack(pady=0)
         label2.configure(bg="red")
         sleep(1)
-
 
 root = tk.Tk()
 root.title("Password Entry")
